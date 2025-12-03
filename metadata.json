@@ -1,0 +1,5 @@
+{
+  "name": "TÓM TẮT NỘI DUNG VĂN BẢN HOÀN CHỈNH2",
+  "description": "Một ứng dụng cho phép người dùng tải lên tệp văn bản (.txt, .pdf, .docx) và sử dụng Gemini AI để tạo một bản tóm tắt ngắn gọn. Người dùng có thể tùy chỉnh độ dài tóm tắt và ngôn ngữ đầu ra.",
+  "requestFramePermissions": []
+}
